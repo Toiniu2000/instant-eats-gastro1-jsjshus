@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Instant Eats - Bowl Poké Tropical</title>
+<style>
+  body {
+    margin: 0;
+    font-family: 'Arial Rounded MT Bold','Helvetica Neue',sans-serif;
+    background: #FFEEE9;
+    color: #2D1C1C;
+    padding: 10vh 8vw;
+    line-height: 1.8;
+  }
+  .title {
+    font-size: 3.2em;
+    color: #34C88A;
+    font-weight: bold;
+    text-shadow: 0 0 12px #b4f5dd;
+    margin-bottom: 5vh;
+  }
+  .platforms {
+    font-size: 1.2em;
+    color: #34C88A;
+    margin-bottom: 10vh;
+  }
+  .platforms a {
+    color: #34C88A;
+    text-decoration: none;
+    margin: 0 0.5em;
+  }
+  .card {
+    background: #FFF3F1;
+    border-radius: 40px;
+    padding: 8vh 6vw;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+  }
+  .section, .step {
+    margin-bottom: 6vh;
+    font-size: 1.25em;
+  }
+  .highlight {
+    background: #FFE0D6;
+    border-left: 8px solid #34C88A;
+    padding: 3vh 4vw;
+    border-radius: 30px;
+    margin-bottom: 6vh;
+    font-size: 1.1em;
+  }
+  b {
+    color: #4B2F2F;
+  }
+  ul.ingredients {
+    margin: 2vh 0 6vh 2vw;
+    font-size: 1.2em;
+    color: #3B2C2C;
+  }
+  ul.ingredients li {
+    margin-bottom: 0.8em;
+  }
+  .quiz {
+    background: #FFF3F1;
+    border-radius: 30px;
+    padding: 4vh 3vw;
+    margin-top: 6vh;
+    font-size: 1.2em;
+  }
+  button {
+    background: #34C88A;
+    color: white;
+    border: none;
+    padding: 1em 2em;
+    margin-top: 1em;
+    font-size: 1em;
+    border-radius: 20px;
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+  <div class="title">🥭 Bowl Poké Tropical</div>
+  <div class="platforms">
+    Disponible sur 
+    <a href="#">TikTok</a> • 
+    <a href="#">Instagram</a> • 
+    <a href="#">Facebook</a>
+  </div>
+  <div class="card">
+    <div class="section">
+      <b>Ingrédients :</b>
+      <ul class="ingredients">
+        <li>150g de riz à sushi cuit</li>
+        <li>100g de saumon frais en dés</li>
+        <li>1/2 mangue coupée en dés</li>
+        <li>1/2 avocat tranché</li>
+        <li>Edamame (50g)</li>
+        <li>Graines de sésame & coriandre fraîche</li>
+        <li>Sauce soja sucrée ou teriyaki</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <b>Préparation :</b>
+      <ol class="step">
+        <li>
+          Cuire le riz et laissez-le refroidir légèrement. 
+          <div class="highlight">
+            <b>Conseil :</b> Pour éviter que le riz ne colle, ajoutez un filet de vinaigre de riz, ça apporte aussi du goût sucré-acide.<br>
+            <b>Fun-fact :</b> Le poké bowl vient d’Hawaï et “poké” signifie “couper en morceaux”.<br>
+            <b>Motivation :</b> Même les bases simples peuvent être spectaculaires si tu les soignes. 💪
+          </div>
+        </li>
+        <li>
+          Dans un bol, disposer le riz comme base. 
+          <div class="highlight">
+            <b>Conseil :</b> Utilise le dos d’une cuillère pour bien étaler le riz sans l’écraser.<br>
+            <b>Fun-fact :</b> Le bol poké original est toujours coloré pour stimuler l’appétit.<br>
+            <b>Motivation :</b> Ton plateau = ton œuvre d’art. Chaque geste compte 🎨.
+          </div>
+        </li>
+        <li>
+          Ajouter harmonieusement le saumon, la mangue, l’avocat et les edamames. 
+          <div class="highlight">
+            <b>Conseil :</b> Alterne les couleurs pour un visuel wow 🌈.<br>
+            <b>Fun-fact :</b> L’avocat contient des bons gras qui boostent ton énergie.<br>
+            <b>Motivation :</b> Une assiette belle = un esprit motivé 😎.
+          </div>
+        </li>
+        <li>
+          Parsemer de graines de sésame et coriandre, puis arroser d’un filet de sauce. 
+          <div class="highlight">
+            <b>Conseil :</b> Ajoute la sauce en dernier pour garder les textures.<br>
+            <b>Fun-fact :</b> Les graines de sésame stimulent la mémoire et la concentration.<br>
+            <b>Motivation :</b> Chaque détail compte, sois fier de ton travail 👏.
+          </div>
+        </li>
+      </ol>
+    </div>
+
+    <div class="quiz">
+      <b>Mini Quiz :</b><br>
+      Quel ingrédient apporte la touche sucrée à ce bowl ?<br>
+      <button onclick="alert('Correct ! La mangue 🍍 apporte la touche sucrée.')">Mangue</button>
+      <button onclick="alert('Non, réessaie !')">Avocat</button>
+      <button onclick="alert('Non, réessaie !')">Saumon</button>
+      <button onclick="alert('Non, réessaie !')">Edamame</button>
+    </div>
+  </div>
+</body>
+</html>
